@@ -27,7 +27,7 @@ exemple :
 ```
 wget curl http://data.assemblee-nationale.fr/static/openData/repository/15/loi/amendements_legis/Amendements_XV.json.zip
 unzip Amendements_XV.json.zip
-jq '.textesEtAmendements .texteleg [] | select(.refTexteLegislatif[12:16] == "0778") .amendements .amendement [] | select(.identifiant .numero == 
+ jq '.textesEtAmendements.texteleg[] | select(.refTexteLegislatif[12:16] == "0778") .amendements .amendement [] | select(.identifiant .numero == "168")' Amendements_XV.json 
 ```
 
 ## API pour gouvernement
