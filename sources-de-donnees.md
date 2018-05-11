@@ -61,14 +61,18 @@ Suggestion : lire aspireameli.py dans <https://framagit.org/parlement-ouvert/tri
 
 <https://www.regardscitoyens.org/> :
 
+### des libs pour extraire les données des parlements
+
 - <https://github.com/regardscitoyens/anpy>
 - <https://github.com/regardscitoyens/senapy>
 
-Notamment, pour la moissoneuses à amendements :
+### une API web pour accéder à l'open data des parlements
+
+<https://git.regardscitoyens.org/regardscitoyens/parlapi>
+
+### Le moissoneuses à amendements de nosdeputes.fr et nossenateurs.fr
 
 <https://github.com/regardscitoyens/nosdeputes.fr/tree/master/batch/amendements>
-
-
 
 ## les projets legilibre et bureau ouvert
 
