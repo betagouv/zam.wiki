@@ -48,15 +48,27 @@ unzip Amendements_XV.json.zip
 - API privée
 - format XML dénormalisé (et obsolète)
 
+# Sénat
+
+à explorer.
+
+Suggestion : lire aspireameli.py dans <https://framagit.org/parlement-ouvert/tricoteuses-daemon>
+
+
 # autres sources
 
 ## regards citoyens
 
-Les moisseuses de <https://www.regardscitoyens.org/> :
+<https://www.regardscitoyens.org/> :
 
 - <https://github.com/regardscitoyens/anpy>
 - <https://github.com/regardscitoyens/senapy>
-- et enfin <https://github.com/regardscitoyens/the-law-factory-parser> :
+
+Notamment, pour la moissoneuses à amendements :
+
+<https://github.com/regardscitoyens/nosdeputes.fr/tree/master/batch/amendements>
+
+
 
 ## les projets legilibre et bureau ouvert
 
