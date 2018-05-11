@@ -1,8 +1,8 @@
 [[_TOC_]]
 
-# Sources des textes de loi
+# Assemblée nationale
 
-## Assemblée nationale
+## sources des textes de loi
 
 Exemples :
 
@@ -11,9 +11,7 @@ Exemples :
 <http://www.assemblee-nationale.fr/15/textes/0778.asp>
 
 
-# sources des amendements
-
-## Assemblée Nationale
+## sources des amendements
 
 ### fonction recherche du site web
 
@@ -49,3 +47,45 @@ unzip Amendements_XV.json.zip
 
 - API privée
 - format XML dénormalisé (et obsolète)
+
+# autres sources
+
+## regards citoyens
+
+Les moisseuses de <https://www.regardscitoyens.org/> :
+
+- <https://github.com/regardscitoyens/anpy>
+- <https://github.com/regardscitoyens/senapy>
+- et enfin <https://github.com/regardscitoyens/the-law-factory-parser> :
+
+## les projets legilibre et bureau ouvert
+
+<https://framagit.org/parlement-ouvert/>
+
+<https://github.com/Legilibre>
+
+En particulier :
+
+### assemblee-nationale.sh
+
+Extraction des donnees du site web de l'A.N. par feuilles XSLT.
+
+<https://framagit.org/parlement-ouvert/assemblee-nationale.sh>
+
+### tricoteuse
+
+Des moissonneuse en "temps réel", pour l'A.N. et le sénat.
+
+<https://framagit.org/parlement-ouvert/tricoteuses-daemon>
+
+### Archeo-lex
+
+Transforme la code de la loi en markdown + git
+
+<https://github.com/Legilibre/Archeo-Lex>
+
+### legi
+
+manipule les archives de la base LEGI
+
+<https://github.com/Legilibre/legi.py>
