@@ -2,14 +2,15 @@
 
 # Assemblée nationale
 
-## sources des textes de loi
+## Projets de loi
 
-Exemples :
+Liste des projets de loi (HTML) : <http://www2.assemblee-nationale.fr/documents/liste/%28type%29/projets-loi>
 
-<http://www2.assemblee-nationale.fr/documents/notice/15/projets/pl0778/(index)/projets-loi>
+Un projet de loi (HTML) :
 
-<http://www.assemblee-nationale.fr/15/textes/0778.asp>
+- avec la navigation : <http://www2.assemblee-nationale.fr/documents/notice/15/projets/pl0778/(index)/projets-loi>
 
+- juste le texte : <http://www.assemblee-nationale.fr/15/textes/0778.asp>
 
 ## sources des amendements
 
