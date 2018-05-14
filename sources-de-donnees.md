@@ -52,7 +52,10 @@ unzip Amendements_XV.json.zip
 
 à explorer.
 
-Suggestion : lire aspireameli.py dans <https://framagit.org/parlement-ouvert/tricoteuses-daemon>
+Suggestions : 
+- lire aspireameli.py dans <https://framagit.org/parlement-ouvert/tricoteuses-daemon>
+- lire la [doc de l'API opendata des amendements du Sénat](http://data.senat.fr/ameli/)
+- exploiter la [liste des projets de loi sur le point d'être examinés au Sénat](http://www.senat.fr/dossiers-legislatifs/textes-recents.html)
 
 
 # autres sources
