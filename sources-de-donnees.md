@@ -31,7 +31,7 @@ exemple :
 
 <http://eliasse.assemblee-nationale.fr/eliasse/amendement.do?legislature=15&bibard=778&bibardSuffixe=&organeAbrv=CION_LOIS&numAmdt=CL168>
 
-### data
+### opendata
 
 - format : XML ou json 
 - des gros fichiers zippés contenant toutes les données de la 15ème législature
