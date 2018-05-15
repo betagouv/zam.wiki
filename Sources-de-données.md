@@ -60,7 +60,7 @@ Il est possible de récupérer un dump complet de la base (voir [tricoteuses-dae
 Il est aussi possible de requêter des informations « en temps réel » depuis cette base via des requêtes HTTP : 
 
 - liste de tous les amendements déposées pour un projet de loi, par ordre de dépôt, au format CSV : <http://www.senat.fr/amendements/2017-2018/63/jeu_complet_2017-2018_63.csv>
-- liste de tous les amendements discutés en séance (sous-ensemble des précédents), par ordre de passage, au format JSON : <http://www.senat.fr/amendements/2017-2018/63/liste_discussion.json>
+- liste de tous les amendements discutés en séance (sous-ensemble des précédents), par ordre de passage, au format JSON : <http://www.senat.fr/enseance/2017-2018/63/liste_discussion.json>
 
 ## Autres pistes
 
