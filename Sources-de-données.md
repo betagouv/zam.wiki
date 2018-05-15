@@ -51,11 +51,19 @@ unzip Amendements_XV.json.zip
 
 # Sénat
 
-à explorer.
+## Amendements
 
-Suggestions : 
-- lire aspireameli.py dans <https://framagit.org/parlement-ouvert/tricoteuses-daemon>
-- lire la [doc de l'API opendata des amendements du Sénat](http://data.senat.fr/ameli/)
+Les amendements vivent dans [AMELI](http://data.senat.fr/ameli/), une base de données PostgreSQL 8.4 dont le schéma est documenté [ici](https://framagit.org/parlement-ouvert/tricoteuses-daemon/blob/master/doc/ameli-schema.png).
+
+Il est possible de récupérer un dump complet de la base (voir [tricoteuses-daemon](https://framagit.org/parlement-ouvert/tricoteuses-daemon) pour un exemple), mais ce n'est pas forcément la manière la plus simple d'accéder aux données, ni la plus rapide (la périodicité de mise à jour des dumps n'est pas précisée).
+
+Il est aussi possible de requêter des informations « en temps réel » depuis cette base via des requêtes HTTP : 
+
+- liste de tous les amendements déposées pour un projet de loi, par ordre de dépôt, au format CSV : <http://www.senat.fr/amendements/2017-2018/63/jeu_complet_2017-2018_63.csv>
+- liste de tous les amendements discutés en séance (sous-ensemble des précédents), par ordre de passage, au format JSON : <http://www.senat.fr/amendements/2017-2018/63/liste_discussion.json>
+
+## Autres pistes
+
 - exploiter la [liste des projets de loi sur le point d'être examinés au Sénat](http://www.senat.fr/dossiers-legislatifs/textes-recents.html)
 
 
