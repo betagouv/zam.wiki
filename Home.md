@@ -2,4 +2,4 @@
 
 [Backlog](https://zam.framaboard.org/?controller=BoardViewController&action=show&project_id=1)
 
-[[sources de donnees]]
+[[Sources de donnees]]
