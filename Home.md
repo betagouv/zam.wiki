@@ -2,4 +2,6 @@
 
 [Backlog](https://zam.framaboard.org/?controller=BoardViewController&action=show&project_id=1)
 
-[[Sources de donnees]]
+La doc des [[Sources de donnees]]
+
+[La démo (pas encore publique)](https://zam.beta.gouv.fr/)
