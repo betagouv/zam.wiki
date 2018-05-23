@@ -2,9 +2,15 @@
 
 **Interstitiel** : article inséré après un autre par un amendement (p. ex. « Article 34 bis ») ; par extension, un amendement qui introduit un article interstitiel.
 
+**Dérouleur** : affichage en temps réel de l'ordre du jour de la séance à l'Assemblée nationale ou au Sénat.
+
 **Jaunes** : documents (internes au ministère) associés à chaque article du projet de loi : explications techniques, études d'impact, argumentaires, etc.
 
 **Liasse** : la liste de tous les amendements déposés sur un texte de loi.
+
+**PLF** : projet de loi de finances.
+
+**PLFSS** : projet de loi de financement de la sécurité sociale.
 
 **Projet de loi** : texte législatif à l'initiative du gouvernement.
 
