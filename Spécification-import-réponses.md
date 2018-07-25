@@ -18,7 +18,7 @@ NB : si d'autres colonnes que ces 4 là sont présentes dans le tableau, c'est s
 
 ## Le format du tableau
 
-Si vous partez d'un tableau Excel, il faut le convertir en CSV : pour cela, il suffit de faire un _Enregistrer sous_ et de sélectionner dans la liste le format CSV séparateur point-virgule. C'est généralement la seule manière que l'on à de le faire sur nos PC mais sachez que le séparateur virgule (proposé par défaut sous d'autres systèmes d'exploitation) fonctionnerait également.
+Si vous partez d'un tableau Excel, il faut le convertir en CSV : pour cela, il suffit de faire un _Enregistrer sous_ et de sélectionner dans la liste le format CSV séparateur point-virgule. C'est généralement la seule manière que l'on a de le faire sur nos PC mais sachez que le séparateur virgule (proposé par défaut sous d'autres systèmes d'exploitation) fonctionnerait également.
 
 ![Choix export Excel](https://github.com/betagouv/zam/blob/master/wiki_images/choix-export-excel.png)
 
