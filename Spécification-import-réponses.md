@@ -22,13 +22,13 @@ Si vous partez d'un tableau excel, il faut le convertir en CSV : pour cela, il s
 
 ![Choix export Excel](https://github.com/betagouv/zam/blob/master/wiki_images/choix-export-excel.png)
 
-En plus du format CSV, il faut s'assurer que le document est enregistré dans le bon encodage. Par défaut, votre document est généralement en encodage ANSI or nous voulons de l'Utf-8. Pour traduire le document dans le bon encodage, il faut passer par le bloc-notes. Ouvrez votre document CSV avec Notepad:
+En plus du format CSV, il faut s'assurer que le document est enregistré dans le bon encodage. Par défaut, votre document est généralement en encodage ANSI or nous voulons de l'Utf-8. Pour traduire le document dans le bon encodage, il faut passer par le bloc-notes. Ouvrez votre document CSV :
 
-![Icône Notepad](https://github.com/betagouv/zam/blob/master/wiki_images/icone-notepad.png)
+![Icône Bloc-notes](https://github.com/betagouv/zam/blob/master/wiki_images/icone-bloc-notes.png)
 
 Faites un Enregistrer sous en sélectionnant l'encodage Utf-8.
 
-![Enregistrement Notepad](https://github.com/betagouv/zam/blob/master/wiki_images/enregistrement-notepad.png)
+![Enregistrement Bloc-notes](https://github.com/betagouv/zam/blob/master/wiki_images/enregistrement-bloc-notes.png)
 
 
 Votre document est prêt à être chargé sur l'outil :)
