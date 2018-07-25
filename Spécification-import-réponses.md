@@ -8,29 +8,29 @@ Le fichier CSV doit répondre à 2 contraintes afin d'être "compris" par l'outi
 
 Le tableau doit comprendre (au moins) 4 colonnes. Elles peuvent être vides, mais doivent être présentes, c'est-à-dire qu'à la première ligne du tableau, on trouve au moins 4 titres de colonnes, qui correspondent à ceux ci-dessous :
 
-- la colonne "N° amdt" contenant le numéro des amendements ; elle doit être libellée exactement comme ceci `N° amdt` ; elle comporte uniquement des numéros sous forme de chiffres (pas de lettre donc notamment pas de mention à la rectification éventuelle de l'amendement, pas d'espace)
-- la colonne "Objet amdt" contenant la description du contenu de l'amendement ; elle doit être libellée exactement comme ceci `Objet amdt` ; elle comporte du texte (chiffres, lettres et ponctuation... pas d'interdit particulier)
-- la colonne "Avis du Gouvernement" contenant la position sur l'amendement ; elle doit être libellée exactement comme ceci `Avis du Gouvernement` ; elle comporte forcément l'un des 8 avis possibles, écrits exactement comme ceci (respecter les majuscules, les accents, les espaces) : Favorable ; Défavorable ; Favorable sous réserve de ; Retrait ; Retrait au profit de ; Retrait sinon rejet ; Retrait sous réserve de ; Sagesse
-- la colonne "Réponse" contenant les éléments de réponse appuyant l'avis ; elle doit être libellée exactement comme ceci `Réponse` ; elle comporte du texte (chiffres, lettres et ponctuation... pas d'interdit particulier)
+- la colonne "N° amdt" contenant le numéro des amendements ; elle doit être libellée exactement comme ceci : `N° amdt` ; elle comporte uniquement des numéros sous forme de chiffres (pas de lettre donc notamment pas de mention à la rectification éventuelle de l'amendement, pas d'espace)
+- la colonne "Objet amdt" contenant la description du contenu de l'amendement ; elle doit être libellée exactement comme ceci : `Objet amdt` ; elle comporte du texte (chiffres, lettres et ponctuation... pas d'interdit particulier)
+- la colonne "Avis du Gouvernement" contenant la position sur l'amendement ; elle doit être libellée exactement comme ceci : `Avis du Gouvernement` ; elle comporte forcément l'un des 8 avis possibles, écrits exactement comme ceci (respecter les majuscules, les accents, les espaces) : Favorable ; Défavorable ; Favorable sous réserve de ; Retrait ; Retrait au profit de ; Retrait sinon rejet ; Retrait sous réserve de ; Sagesse
+- la colonne "Réponse" contenant les éléments de réponse appuyant l'avis ; elle doit être libellée exactement comme ceci : `Réponse` ; elle comporte du texte (chiffres, lettres et ponctuation... pas d'interdit particulier)
 
 NB : si le contenu de la colonne réponse est vide (mais que le titre est présent), l'outil récupèrera l'avis mais laissera vide le champ réponse.
 NB : si d'autres colonnes que ces 4 là sont présentes dans le tableau, c'est sans impact, le chargement passera quand même.
 
 ## Le format du tableau
 
-Si vous partez d'un tableau excel, il faut le convertir en CSV : pour cela, il suffit de faire un Enregistrer sous et de sélectionner dans la liste le format CSV séparateur point-virgule. C'est généralement la seule manière que l'on à de le faire sur nos PC mais sachez que le séparateur virgule (proposé par défaut sous d'autres systèmes d'exploitation) fonctionnerait également.
+Si vous partez d'un tableau Excel, il faut le convertir en CSV : pour cela, il suffit de faire un _Enregistrer sous_ et de sélectionner dans la liste le format CSV séparateur point-virgule. C'est généralement la seule manière que l'on à de le faire sur nos PC mais sachez que le séparateur virgule (proposé par défaut sous d'autres systèmes d'exploitation) fonctionnerait également.
 
 ![Choix export Excel](https://github.com/betagouv/zam/blob/master/wiki_images/choix-export-excel.png)
 
-En plus du format CSV, il faut s'assurer que le document est enregistré dans le bon encodage. Par défaut, votre document est généralement en encodage ANSI or nous voulons de l'Utf-8. Pour traduire le document dans le bon encodage, il faut passer par le bloc-notes. Ouvrez votre document CSV :
+En plus du format CSV, il faut s'assurer que le document est enregistré dans le bon encodage. Par défaut, votre document est généralement en encodage ANSI or nous voulons de l'UTF-8. Pour traduire le document dans le bon encodage, il faut passer par le bloc-notes. Ouvrez votre document CSV :
 
 ![Icône Bloc-notes](https://github.com/betagouv/zam/blob/master/wiki_images/icone-bloc-notes.png)
 
-Faites un Enregistrer sous en sélectionnant l'encodage Utf-8.
+Faites un _Enregistrer sous_ en sélectionnant l'encodage UTF-8.
 
 ![Enregistrement Bloc-notes](https://github.com/betagouv/zam/blob/master/wiki_images/enregistrement-bloc-notes.png)
 
 
-Votre document est prêt à être chargé sur l'outil :)
+Votre document est prêt à être chargé sur l'outil ! :)
 
-N'hésitez pas à nous contacter en cas de question ou problème.
+N'hésitez pas à nous contacter (contact@zam.beta.gouv.fr) en cas de question ou problème.
