@@ -12,7 +12,7 @@ Le tableau doit comprendre (au moins) 4 colonnes. Elles peuvent être vides, mai
 - la colonne "Objet amdt" contenant la description du contenu de l'amendement ; elle doit être libellée exactement comme ceci : `Objet amdt` ; elle comporte du texte (chiffres, lettres et ponctuation... pas d'interdit particulier)
 - la colonne "Avis du Gouvernement" contenant la position sur l'amendement ; elle doit être libellée exactement comme ceci : `Avis du Gouvernement` ; elle comporte forcément l'un des 8 avis possibles, écrits exactement comme ceci (respecter les majuscules, les accents, les espaces) : `Favorable` ; `Défavorable` ; `Favorable sous réserve de` ; `Retrait` ; `Retrait au profit de` ; `Retrait sinon rejet` ; `Retrait sous réserve de` ; `Sagesse`
 - la colonne "Réponse" contenant les éléments de réponse appuyant l'avis ; elle doit être libellée exactement comme ceci : `Réponse` ; elle comporte du texte (chiffres, lettres et ponctuation... pas d'interdit particulier)
-- la colonne "Commentaires" contenant les commentaires relatifs à l'amendement : elle doit être libellée exactement comme ceci `Commentaires` ; elle est optionnelle
+- la colonne "Commentaires" contenant les commentaires relatifs à l'amendement ; elle doit être libellée exactement comme ceci : `Commentaires` ; elle est optionnelle
 
 NB : si le contenu de la colonne réponse est vide (mais que le titre est présent), l'outil récupèrera l'avis mais laissera vide le champ réponse.
 NB : si d'autres colonnes que ces 4 là sont présentes dans le tableau, c'est sans impact, le chargement passera quand même.
