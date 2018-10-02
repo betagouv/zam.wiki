@@ -1,4 +1,6 @@
-Pour rappel, le chargement d'un lot de réponses par tableau est l'alternative à la saisie manuelle des réponses dans l'outil et permet d'associer en un seul coup plusieurs objets, avis, réponses à plusieurs amendements. 
+Pour rappel, le chargement d'un lot de réponses par tableau est l'alternative à la saisie manuelle des réponses dans l'outil et permet d'associer en un seul coup plusieurs objets, avis, réponses à plusieurs amendements.
+
+Vous pouvez y accéder via les options avancées lorsque vous êtes sur la liste des amendements : 
 
 ![Champ de téléversement des réponses](https://github.com/betagouv/zam/blob/master/wiki_images/champ-reponses.png)
 
@@ -8,7 +10,7 @@ Le fichier CSV doit répondre à 2 contraintes afin d'être "compris" par l'outi
 
 Le tableau doit comprendre (au moins) 4 colonnes. Elles peuvent être vides, mais doivent être présentes, c'est-à-dire qu'à la première ligne du tableau, on trouve au moins 4 titres de colonnes, qui correspondent à ceux ci-dessous :
 
-- la colonne "Nº amdt" contenant le numéro des amendements ; elle doit être libellée exactement comme ceci : `Nº amdt` ; elle comporte uniquement des numéros sous forme de chiffres (pas de lettre donc notamment pas de mention à la rectification éventuelle de l'amendement, pas d'espace)
+- la colonne "Num amdt" contenant le numéro des amendements ; elle doit être libellée exactement comme ceci : `Num amdt` ; elle comporte uniquement des numéros sous forme de chiffres (pas de lettre donc notamment pas de mention à la rectification éventuelle de l'amendement, pas d'espace)
 - la colonne "Objet amdt" contenant la description du contenu de l'amendement ; elle doit être libellée exactement comme ceci : `Objet amdt` ; elle comporte du texte (chiffres, lettres et ponctuation... pas d'interdit particulier)
 - la colonne "Avis du Gouvernement" contenant la position sur l'amendement ; elle doit être libellée exactement comme ceci : `Avis du Gouvernement` ; elle comporte forcément l'un des 8 avis possibles, écrits exactement comme ceci (respecter les majuscules, les accents, les espaces) : `Favorable` ; `Défavorable` ; `Favorable sous réserve de` ; `Retrait` ; `Retrait au profit de` ; `Retrait sinon rejet` ; `Retrait sous réserve de` ; `Sagesse`
 - la colonne "Réponse" contenant les éléments de réponse appuyant l'avis ; elle doit être libellée exactement comme ceci : `Réponse` ; elle comporte du texte (chiffres, lettres et ponctuation... pas d'interdit particulier)
