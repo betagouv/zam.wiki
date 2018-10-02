@@ -2,7 +2,7 @@ Pour rappel, le chargement d'un lot de réponses par tableau est l'alternative �
 
 Vous pouvez y accéder via les options avancées lorsque vous êtes sur la liste des amendements : 
 
-![Champ de téléversement des réponses](https://github.com/betagouv/zam/blob/master/wiki_images/champ-reponses.png)
+![Champ de téléversement des réponses](https://github.com/betagouv/zam/blob/f7dd5a9f92fd4b3702c31c95810cf43cde42d708/wiki_images/champ-reponses.png)
 
 Le fichier CSV doit répondre à 2 contraintes afin d'être "compris" par l'outil. 
 
