@@ -1,8 +1,8 @@
 Pour rappel, le chargement d'un lot de réponses par tableau est l'alternative à la saisie manuelle des réponses dans l'outil et permet d'associer en un seul coup plusieurs objets, avis, réponses à plusieurs amendements.
 
-Vous pouvez y accéder via l'item « Options avancées » dans la barre de navigation en haut de l'écran : 
+Vous pouvez y accéder via l'item « Options avancées » dans le menu depuis l'index (ou toute autre page de la lecture) : 
 
-![Champ de téléversement des réponses](https://github.com/betagouv/zam/blob/c63ff1f9dff92a05797dda004be608d7c7febf07/wiki_images/champ-reponses.png)
+![Champ de téléversement des réponses](https://github.com/betagouv/zam/blob/3d43c675d42d72a8c98f510632fea0b4e478a55c/wiki_images/champ-reponses.png)
 
 Le fichier CSV doit répondre à 2 contraintes afin d'être « compris » par l'outil. 
 
