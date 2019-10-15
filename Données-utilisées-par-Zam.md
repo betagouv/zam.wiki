@@ -1,5 +1,3 @@
-# Données utilisées par Zam
-
 ## Sénat
 
 ### Amendements
