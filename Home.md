@@ -1,6 +1,7 @@
 ## Sur le wiki :
 
-- La doc des [[sources de donnees]]
+- La liste des [[données utilisées par Zam]]
+- Un [[inventaire des sources de données]]
 - Le [[glossaire]]
 
 ## Ailleurs :
