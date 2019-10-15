@@ -10,4 +10,4 @@
 
 [Le backlog](https://zam.framaboard.org/?controller=BoardViewController&action=show&project_id=1)
 
-[La démo](https://zam.beta.gouv.fr/) (pas encore publique)
+[La démo](https://zam-demo.beta.gouv.fr/)
