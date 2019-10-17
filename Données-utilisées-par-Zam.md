@@ -50,7 +50,7 @@ Utilisé pour récupérer le contenu des articles du texte, via les bibliothèqu
 
 `http://www.assemblee-nationale.fr/<LEG>/xml/amendements/<TEXTE>/<ORGANE>/<NUM>.xml` (qui redirige vers `http://www.assemblee-nationale.fr/dyn/<LEG>/amendements/<TEXTE>/<ORGANE>/<NUM>.xml`)
 
-### Dossiers législatifs (open data)
+### Dossiers législatifs (open data, mise à jour toutes les 24h)
 
 Utilisé pour :
 - alimenter la liste des dossiers législatifs
@@ -60,7 +60,7 @@ Utilisé pour :
 
 `http://data.assemblee-nationale.fr/static/openData/repository/15/loi/dossiers_legislatifs/Dossiers_Legislatifs_XV.json.zip`
 
-### Organes et acteurs (open data)
+### Organes et acteurs (open data, mise à jour toutes les 24h)
 
 Utilisé pour :
 - récupérer le nom et le groupe de l'auteur de l'amendement à partir de leurs identifiants (tribunId).
