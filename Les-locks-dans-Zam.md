@@ -1,8 +1,8 @@
 # Les locks dans Zam
 
-Il y a quatre types de *locks* (verrous) dans l'application Zam.
-
 Les locks servent à coordonner les accès concurrents par différents processus ou threads à une même donnée.
+
+Il y a quatre types de *locks* (verrous) dans l'application Zam :
 
 1. les locks de la base de données
 2. les locks pour les tâches Huey
