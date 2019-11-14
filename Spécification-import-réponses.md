@@ -1,4 +1,4 @@
-Pour rappel, le chargement d'un lot de réponses par tableau est l'alternative à la saisie manuelle des réponses dans l'outil et permet d'associer en un seul coup plusieurs objets, avis, réponses à plusieurs amendements.
+Pour rappel, le chargement d'un tableau de réponses est l'alternative à la saisie manuelle des réponses dans l'outil et permet d'associer en un seul coup plusieurs objets, avis, réponses à plusieurs amendements et/ou à les placer directement sur une table / dans une boîte.
 
 Vous pouvez y accéder via l'item « Options avancées » dans le menu depuis l'index (ou toute autre page de la lecture) : 
 
@@ -26,9 +26,12 @@ On qualifie ces colonnes d'obligatoires car il est nécessaire qu'elles soient p
 
 Vous avez la possibilité d'importer des commentaires relatifs à l'amendement. Pour ce faire, la colonne "Commentaires" doit être ajoutée au tableau ; elle doit être libellée exactement comme ceci : `Commentaires` ; elle comporte du texte (chiffres, lettres et ponctuation... pas d'interdit particulier).
 
-Vous avez également la possibilité d'importer des affectations, donc de créer des tables grâce au tableau. Pour ce faire, les 2 colonnes "Affectation (email)" et "Affectation (nom)" doivent être ajoutées au tableau ; elles doivent être libellée exactement comme ceci : `Affectation (email)` et `Affectation (nom)`.
-La colonne "Affectation (email)" comporte une adresse email correspondant à l'adresse de la table à créer ; ex : "nouvelletable@zam.fr".
-La colonne "Affectation (nom)" comporte le nom de la table à créer ; ex : "Nouvelle table".
+Vous avez également la possibilité d'importer des affectations, donc de placer des amendements sur des tables ou des boîtes (et même de créer des boîtes) grâce au tableau.
+Pour ce faire, les 3 colonnes "Affectation (email)", "Affectation (nom)" et "Affectation (boite)" doivent être ajoutées au tableau ; elles doivent être libellées exactement comme ceci : `Affectation (email)`, `Affectation (nom)` et `Affectation (boite)`.
+La colonne "Affectation (email)" comporte une adresse courriel valide correspondant à l'adresse de la table sur laquelle poser l'amendement ; ex : "micheline.dupont@ministere.gouv.fr". Attention, l'utilisateur concerné doit avoir été invité à participer au dossier législatif pour pouvoir accéder à sa table.
+La colonne "Affectation (nom)" comporte le nom de la personne ; ex : "Micheline Dupont".
+Pour poser l'amendement sur la table de Micheline Dupont, il suffit de renseigner la colonne "Affectation (email)" (en revanche, le seul remplissage de la colonne "Affectation (nom)" ne suffit pas à poser l'amendement sur la table de Micheline).
+La colonne "Affectation (boite)" comporte l'intitulé de la boîte sur laquelle poser l'amendement / la boîte à créer ; ex : "contributions externes".
 
 On qualifie ces colonnes d'optionnelles car l'import pourra tout à fait passer sans qu'elles soient inclues dans le document et même si aucune cellule ne contient ce libellé dans la première ligne du tableau.
 
